@@ -1,0 +1,6 @@
+path: "/content/drive/MyDrive/FINALHOSTELDAYSCHOLAR"
+train: "images/train"
+val: "images/train"
+
+names:
+  0: id-card
